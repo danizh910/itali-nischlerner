@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "il",
+    "rank": 1,
+    "es": "il",
+    "de": [
+      "der (bestimmter Artikel, maskulin)"
+    ],
+    "pos": "adj",
+    "example_es": "Il libro è sulla tavola.",
+    "example_de": "Das Buch liegt auf dem Tisch.",
+    "note": "Bestimmter Artikel, Singular maskulin. Vor 's' + Konsonant, 'z', 'gn', 'ps', 'x' oder 'y' wird daraus 'lo'."
+  },
+  {
+    "id": "la",
+    "rank": 2,
+    "es": "la",
+    "de": [
+      "die (bestimmter Artikel, feminin)"
+    ],
+    "pos": "adj",
+    "example_es": "La casa è molto grande.",
+    "example_de": "Das Haus ist sehr groß.",
+    "note": "Bestimmter Artikel, Singular feminin. Vor Vokal wird daraus 'l''."
+  },
+  {
+    "id": "i",
+    "rank": 3,
+    "es": "i",
+    "de": [
+      "die (bestimmter Artikel, maskulin Plural)"
+    ],
+    "pos": "adj",
+    "example_es": "I bambini giocano nel parco.",
+    "example_de": "Die Kinder spielen im Park.",
+    "note": "Plural von 'il'."
+  },
+  {
+    "id": "le",
+    "rank": 4,
+    "es": "le",
+    "de": [
+      "die (bestimmter Artikel, feminin Plural)"
+    ],
+    "pos": "adj",
+    "example_es": "Le farmacie chiudono alle otto.",
+    "example_de": "Die Apotheken schließen um acht Uhr.",
+    "note": "Plural von 'la'."
+  },
+  {
+    "id": "un",
+    "rank": 5,
+    "es": "un",
+    "de": [
+      "ein"
+    ],
+    "pos": "adj",
+    "example_es": "Vorrei un caffè, per favore.",
+    "example_de": "Ich möchte einen Kaffee, bitte.",
+    "note": "Unbestimmter Artikel, Singular maskulin."
+  },
+  {
+    "id": "una",
+    "rank": 6,
+    "es": "una",
+    "de": [
+      "eine"
+    ],
+    "pos": "adj",
+    "example_es": "Ho una domanda.",
+    "example_de": "Ich habe eine Frage.",
+    "note": "Unbestimmter Artikel, Singular feminin. Vor Vokal meist 'un'' (mit Apostroph)."
+  },
+  {
+    "id": "dei",
+    "rank": 7,
+    "es": "dei",
+    "de": [
+      "einige (maskulin)"
+    ],
+    "pos": "adj",
+    "example_es": "Ci sono dei libri sul tavolo.",
+    "example_de": "Es liegen ein paar Bücher auf dem Tisch.",
+    "note": "Partitiver Artikel (aus 'di' + 'i'), zeigt eine unbestimmte Menge an."
+  },
+  {
+    "id": "delle",
+    "rank": 8,
+    "es": "delle",
+    "de": [
+      "einige (feminin)"
+    ],
+    "pos": "adj",
+    "example_es": "Ho comprato delle mele.",
+    "example_de": "Ich habe ein paar Äpfel gekauft."
+  },
+  {
+    "id": "io",
+    "rank": 9,
+    "es": "io",
+    "de": [
+      "ich"
+    ],
+    "pos": "pron",
+    "example_es": "Io vengo dalla Germania.",
+    "example_de": "Ich komme aus Deutschland."
+  },
+  {
+    "id": "tu",
+    "rank": 10,
+    "es": "tu",
+    "de": [
+      "du"
+    ],
+    "pos": "pron",
+    "example_es": "Tu parli italiano?",
+    "example_de": "Sprichst du Italienisch?"
+  },
+  {
+    "id": "lui",
+    "rank": 11,
+    "es": "lui",
+    "de": [
+      "er"
+    ],
+    "pos": "pron",
+    "example_es": "Lui lavora in banca.",
+    "example_de": "Er arbeitet bei einer Bank."
+  },
+  {
+    "id": "lei",
+    "rank": 12,
+    "es": "lei",
+    "de": [
+      "sie (Einzahl)"
+    ],
+    "pos": "pron",
+    "example_es": "Lei vive a Roma.",
+    "example_de": "Sie lebt in Rom."
+  },
+  {
+    "id": "lei-2",
+    "rank": 13,
+    "es": "Lei",
+    "de": [
+      "Sie (Höflichkeitsform)"
+    ],
+    "pos": "pron",
+    "example_es": "Come sta Lei?",
+    "example_de": "Wie geht es Ihnen?",
+    "note": "Höfliche Anrede, wird großgeschrieben und mit der er/sie-Form konjugiert."
+  },
+  {
+    "id": "noi",
+    "rank": 14,
+    "es": "noi",
+    "de": [
+      "wir"
+    ],
+    "pos": "pron",
+    "example_es": "Noi andiamo al cinema.",
+    "example_de": "Wir gehen ins Kino.",
+    "note": "Unterscheidet nicht nach Genus - eine einzige Form für alle."
+  },
+  {
+    "id": "voi",
+    "rank": 15,
+    "es": "voi",
+    "de": [
+      "ihr"
+    ],
+    "pos": "pron",
+    "example_es": "Voi venite domani?",
+    "example_de": "Kommt ihr morgen?",
+    "note": "Dient im modernen Italienisch für alle Anredeformen der Mehrzahl, unabhängig von Höflichkeit."
+  },
+  {
+    "id": "loro",
+    "rank": 16,
+    "es": "loro",
+    "de": [
+      "sie (Mehrzahl), ihnen"
+    ],
+    "pos": "pron",
+    "example_es": "Loro vivono a Barcellona.",
+    "example_de": "Sie leben in Barcelona.",
+    "note": "Unterscheidet nicht nach Genus; nachgestellt bedeutet es auch 'ihnen' (indirektes Objekt)."
+  },
+  {
+    "id": "mi",
+    "rank": 17,
+    "es": "mi",
+    "de": [
+      "mich, mir"
+    ],
+    "pos": "pron",
+    "example_es": "Mi chiamo Anna.",
+    "example_de": "Ich heiße Anna.",
+    "note": "Reflexiv-/Objektpronomen der 1. Person Singular."
+  },
+  {
+    "id": "ti",
+    "rank": 18,
+    "es": "ti",
+    "de": [
+      "dich, dir"
+    ],
+    "pos": "pron",
+    "example_es": "Ti vedo domani.",
+    "example_de": "Ich sehe dich morgen."
+  },
+  {
+    "id": "si",
+    "rank": 19,
+    "es": "si",
+    "de": [
+      "sich"
+    ],
+    "pos": "pron",
+    "example_es": "Lei si alza alle sette.",
+    "example_de": "Sie steht um sieben Uhr auf.",
+    "note": "Reflexivpronomen der 3. Person."
+  },
+  {
+    "id": "lo",
+    "rank": 20,
+    "es": "lo",
+    "de": [
+      "ihn, es"
+    ],
+    "pos": "pron",
+    "example_es": "Non lo capisco.",
+    "example_de": "Ich verstehe es nicht."
+  },
+  {
+    "id": "gli",
+    "rank": 21,
+    "es": "gli",
+    "de": [
+      "ihm"
+    ],
+    "pos": "pron",
+    "example_es": "Gli do il libro.",
+    "example_de": "Ich gebe ihm das Buch.",
+    "note": "Indirektes Objektpronomen; im gesprochenen Italienisch oft auch informell für 'ihnen' (statt 'loro') verwendet."
+  },
+  {
+    "id": "ci",
+    "rank": 23,
+    "es": "ci",
+    "de": [
+      "uns"
+    ],
+    "pos": "pron",
+    "example_es": "Ci vediamo presto.",
+    "example_de": "Wir sehen uns bald."
+  },
+  {
+    "id": "vi",
+    "rank": 24,
+    "es": "vi",
+    "de": [
+      "euch"
+    ],
+    "pos": "pron",
+    "example_es": "Vi invito a cena.",
+    "example_de": "Ich lade euch zum Abendessen ein."
+  },
+  {
+    "id": "mio",
+    "rank": 25,
+    "es": "mio",
+    "de": [
+      "mein, meiner"
+    ],
+    "pos": "adj",
+    "example_es": "Mio fratello abita vicino.",
+    "example_de": "Mein Bruder wohnt in der Nähe.",
+    "note": "Genus/Numerus richten sich nach dem Besitz, nicht nach dem Besitzer. Vor den meisten Substantiven steht zusätzlich der bestimmte Artikel ('la mia casa'), nicht aber vor Verwandtschaftsbegriffen im Singular ('mio fratello')."
+  },
+  {
+    "id": "tuo",
+    "rank": 26,
+    "es": "tuo",
+    "de": [
+      "dein, deiner"
+    ],
+    "pos": "adj",
+    "example_es": "Come si chiama il tuo cane?",
+    "example_de": "Wie heißt dein Hund?"
+  },
+  {
+    "id": "suo",
+    "rank": 27,
+    "es": "suo",
+    "de": [
+      "sein, ihr, Ihr"
+    ],
+    "pos": "adj",
+    "example_es": "Suo fratello vive in Perù.",
+    "example_de": "Sein/Ihr Bruder lebt in Peru."
+  },
+  {
+    "id": "nostro",
+    "rank": 28,
+    "es": "nostro",
+    "de": [
+      "unser"
+    ],
+    "pos": "adj",
+    "example_es": "La nostra squadra ha vinto la partita.",
+    "example_de": "Unsere Mannschaft hat das Spiel gewonnen."
+  },
+  {
+    "id": "vostro",
+    "rank": 29,
+    "es": "vostro",
+    "de": [
+      "euer"
+    ],
+    "pos": "adj",
+    "example_es": "Dov'è la vostra macchina?",
+    "example_de": "Wo ist euer Auto?"
+  },
+  {
+    "id": "questo",
+    "rank": 30,
+    "es": "questo",
+    "de": [
+      "dieser, dies"
+    ],
+    "pos": "pron",
+    "example_es": "Questo caffè è molto caldo.",
+    "example_de": "Dieser Kaffee ist sehr heiß."
+  },
+  {
+    "id": "questa",
+    "rank": 31,
+    "es": "questa",
+    "de": [
+      "diese"
+    ],
+    "pos": "pron",
+    "example_es": "Questa città è bellissima.",
+    "example_de": "Diese Stadt ist wunderschön."
+  },
+  {
+    "id": "quello",
+    "rank": 32,
+    "es": "quello",
+    "de": [
+      "jener, der da"
+    ],
+    "pos": "pron",
+    "example_es": "Quell'uomo è il mio insegnante.",
+    "example_de": "Dieser Mann dort ist mein Lehrer.",
+    "note": "Italienisch kennt nur eine Ferne-Stufe für 'jener/der da' (kein Unterschied zwischen 'in deiner Nähe' und 'weiter weg'). Vor Vokal oder bestimmten Konsonanten ändert sich die Form wie beim bestimmten Artikel (quell'uomo, quello studente, quei libri, quegli amici)."
+  },
+  {
+    "id": "quella",
+    "rank": 33,
+    "es": "quella",
+    "de": [
+      "jene, die da"
+    ],
+    "pos": "pron",
+    "example_es": "Non mi piace quell'idea.",
+    "example_de": "Mir gefällt diese Idee nicht."
+  },
+  {
+    "id": "che",
+    "rank": 34,
+    "es": "che",
+    "de": [
+      "dass, der/die/das (Relativpronomen), was (kurz für 'che cosa')"
+    ],
+    "pos": "conj",
+    "example_es": "Credo che tu abbia ragione.",
+    "example_de": "Ich glaube, dass du recht hast.",
+    "note": "Eines der vielseitigsten Wörter im Italienischen: Konjunktion 'dass', Relativpronomen 'der/die/das' für Personen und Sachen, und umgangssprachlich kurz für 'was'."
+  },
+  {
+    "id": "chi",
+    "rank": 35,
+    "es": "chi",
+    "de": [
+      "wer"
+    ],
+    "pos": "pron",
+    "example_es": "Chi è quella persona?",
+    "example_de": "Wer ist diese Person?",
+    "note": "Deckt sowohl das Frage- als auch das Relativpronomen ab ('wer' und 'derjenige, der')."
+  },
+  {
+    "id": "quale",
+    "rank": 36,
+    "es": "quale",
+    "de": [
+      "welcher, welches"
+    ],
+    "pos": "pron",
+    "example_es": "Quale preferisci, il rosso o il blu?",
+    "example_de": "Welchen bevorzugst du, den roten oder den blauen?"
+  },
+  {
+    "id": "cui",
+    "rank": 37,
+    "es": "cui",
+    "de": [
+      "dessen, deren, dem/der (nach Präposition)"
+    ],
+    "pos": "pron",
+    "example_es": "È un autore di cui non ricordo il nome.",
+    "example_de": "Er ist ein Autor, dessen Namen ich nicht erinnere.",
+    "note": "Wird stets mit einer Präposition verwendet (di cui, a cui, con cui ...) und ändert sich nicht nach Genus/Numerus."
+  },
+  {
+    "id": "qualcosa",
+    "rank": 38,
+    "es": "qualcosa",
+    "de": [
+      "etwas"
+    ],
+    "pos": "pron",
+    "example_es": "Vuoi qualcosa da bere?",
+    "example_de": "Möchtest du etwas zu trinken?"
+  },
+  {
+    "id": "qualcuno",
+    "rank": 39,
+    "es": "qualcuno",
+    "de": [
+      "jemand"
+    ],
+    "pos": "pron",
+    "example_es": "Qualcuno bussa alla porta.",
+    "example_de": "Jemand klopft an der Tür."
+  },
+  {
+    "id": "niente",
+    "rank": 40,
+    "es": "niente",
+    "de": [
+      "nichts"
+    ],
+    "pos": "pron",
+    "example_es": "Non voglio niente, grazie.",
+    "example_de": "Ich möchte nichts, danke."
+  },
+  {
+    "id": "nessuno",
+    "rank": 41,
+    "es": "nessuno",
+    "de": [
+      "niemand, kein"
+    ],
+    "pos": "pron",
+    "example_es": "Non c'è nessuno in casa.",
+    "example_de": "Es ist niemand zu Hause.",
+    "note": "Fungiert sowohl als Pronomen ('niemand') als auch als Adjektiv ('kein')."
+  },
+  {
+    "id": "qualche",
+    "rank": 42,
+    "es": "qualche",
+    "de": [
+      "ein paar, irgendein"
+    ],
+    "pos": "adj",
+    "example_es": "Vengo tra qualche giorno.",
+    "example_de": "Ich komme in ein paar Tagen.",
+    "note": "Steht immer vor einem Substantiv im Singular, auch wenn die Bedeutung Plural ist ('qualche giorno' = ein paar Tage)."
+  },
+  {
+    "id": "tutto",
+    "rank": 43,
+    "es": "tutto",
+    "de": [
+      "alles, ganz"
+    ],
+    "pos": "adj",
+    "example_es": "Va tutto bene.",
+    "example_de": "Alles ist gut."
+  },
+  {
+    "id": "tutti",
+    "rank": 44,
+    "es": "tutti",
+    "de": [
+      "alle"
+    ],
+    "pos": "adj",
+    "example_es": "Tutti i giorni mangio frutta.",
+    "example_de": "Jeden Tag esse ich Obst."
+  },
+  {
+    "id": "ogni",
+    "rank": 45,
+    "es": "ogni",
+    "de": [
+      "jeder, jede"
+    ],
+    "pos": "adj",
+    "example_es": "Ogni persona è diversa.",
+    "example_de": "Jede Person ist anders.",
+    "note": "Bleibt immer unverändert und steht vor einem Substantiv im Singular."
+  },
+  {
+    "id": "altro",
+    "rank": 46,
+    "es": "altro",
+    "de": [
+      "ein anderer"
+    ],
+    "pos": "adj",
+    "example_es": "Ho bisogno di un altro bicchiere d'acqua.",
+    "example_de": "Ich brauche noch ein Glas Wasser."
+  },
+  {
+    "id": "altra",
+    "rank": 47,
+    "es": "altra",
+    "de": [
+      "eine andere"
+    ],
+    "pos": "adj",
+    "example_es": "Adesso vivo in un'altra città.",
+    "example_de": "Ich lebe jetzt in einer anderen Stadt."
+  },
+  {
+    "id": "stesso",
+    "rank": 48,
+    "es": "stesso",
+    "de": [
+      "derselbe, gleich"
+    ],
+    "pos": "adj",
+    "example_es": "Abbiamo lo stesso problema.",
+    "example_de": "Wir haben das gleiche Problem."
+  },
+  {
+    "id": "che-cosa",
+    "rank": 49,
+    "es": "che cosa",
+    "de": [
+      "was"
+    ],
+    "pos": "pron",
+    "example_es": "Che cosa stai facendo?",
+    "example_de": "Was machst du gerade?",
+    "note": "Im Alltag oft zu 'cosa' oder 'che' verkürzt."
+  },
+  {
+    "id": "come",
+    "rank": 50,
+    "es": "come",
+    "de": [
+      "wie"
+    ],
+    "pos": "adv",
+    "example_es": "Come ti chiami?",
+    "example_de": "Wie heißt du?"
+  },
+  {
+    "id": "quando",
+    "rank": 51,
+    "es": "quando",
+    "de": [
+      "wann"
+    ],
+    "pos": "adv",
+    "example_es": "Quando arrivi a casa?",
+    "example_de": "Wann kommst du nach Hause?"
+  },
+  {
+    "id": "dove",
+    "rank": 52,
+    "es": "dove",
+    "de": [
+      "wo, wohin"
+    ],
+    "pos": "adv",
+    "example_es": "Dov'è il bagno?",
+    "example_de": "Wo ist die Toilette?",
+    "note": "Deckt sowohl 'wo' als auch 'wohin' ab - ein eigenes Wort für 'wohin' gibt es im Italienischen nicht."
+  },
+  {
+    "id": "perche",
+    "rank": 53,
+    "es": "perché",
+    "de": [
+      "warum, weil"
+    ],
+    "pos": "adv",
+    "example_es": "Perché studi italiano?",
+    "example_de": "Warum lernst du Italienisch?",
+    "note": "Bedeutet je nach Kontext sowohl 'warum' als auch 'weil' - ein und dasselbe Wort für beides."
+  },
+  {
+    "id": "quanto",
+    "rank": 54,
+    "es": "quanto",
+    "de": [
+      "wie viel"
+    ],
+    "pos": "pron",
+    "example_es": "Quanto costa questo?",
+    "example_de": "Wie viel kostet das?"
+  },
+  {
+    "id": "quanta",
+    "rank": 55,
+    "es": "quanta",
+    "de": [
+      "wie viel (feminin)"
+    ],
+    "pos": "pron",
+    "example_es": "Quanta acqua ti serve?",
+    "example_de": "Wie viel Wasser brauchst du?"
+  },
+  {
+    "id": "quanti",
+    "rank": 56,
+    "es": "quanti",
+    "de": [
+      "wie viele (maskulin)"
+    ],
+    "pos": "pron",
+    "example_es": "Quanti anni hai?",
+    "example_de": "Wie alt bist du?"
+  },
+  {
+    "id": "quante",
+    "rank": 57,
+    "es": "quante",
+    "de": [
+      "wie viele (feminin)"
+    ],
+    "pos": "pron",
+    "example_es": "Quante persone vengono?",
+    "example_de": "Wie viele Personen kommen?"
+  },
+  {
+    "id": "essere",
+    "rank": 58,
+    "es": "essere",
+    "de": [
+      "sein"
+    ],
+    "pos": "verbo",
+    "example_es": "Lei è medica.",
+    "example_de": "Sie ist Ärztin.",
+    "note": "'Essere' deckt sowohl dauerhafte Eigenschaften als auch die meisten Zustände ab (z. B. 'sono stanco' = ich bin müde). 'Stare' ist kein zweites 'sein', sondern wird nur in festen Wendungen und für den Verlaufsaspekt verwendet (siehe dort)."
+  },
+  {
+    "id": "stare",
+    "rank": 59,
+    "es": "stare",
+    "de": [
+      "sich befinden, sein (in festen Wendungen)"
+    ],
+    "pos": "verbo",
+    "example_es": "Sto bene, grazie.",
+    "example_de": "Mir geht es gut, danke.",
+    "note": "Wird v. a. in festen Ausdrücken ('stare bene/male' = es geht mir gut/schlecht, 'stare a casa' = zu Hause sein) und zur Bildung des Verlaufs verwendet ('sto mangiando' = ich esse gerade). Für die meisten anderen Fälle von 'sein' verwendet man 'essere'."
+  },
+  {
+    "id": "avere",
+    "rank": 60,
+    "es": "avere",
+    "de": [
+      "haben"
+    ],
+    "pos": "verbo",
+    "example_es": "Ho due fratelli.",
+    "example_de": "Ich habe zwei Brüder."
+  },
+  {
+    "id": "fare",
+    "rank": 61,
+    "es": "fare",
+    "de": [
+      "machen, tun"
+    ],
+    "pos": "verbo",
+    "example_es": "Cosa fai nel weekend?",
+    "example_de": "Was machst du am Wochenende?"
+  },
+  {
+    "id": "potere",
+    "rank": 62,
+    "es": "potere",
+    "de": [
+      "können"
+    ],
+    "pos": "verbo",
+    "example_es": "Puoi aiutarmi?",
+    "example_de": "Kannst du mir helfen?"
+  },
+  {
+    "id": "dire",
+    "rank": 63,
+    "es": "dire",
+    "de": [
+      "sagen"
+    ],
+    "pos": "verbo",
+    "example_es": "Non so cosa dire.",
+    "example_de": "Ich weiß nicht, was ich sagen soll."
+  },
+  {
+    "id": "andare",
+    "rank": 64,
+    "es": "andare",
+    "de": [
+      "gehen, fahren"
+    ],
+    "pos": "verbo",
+    "example_es": "Vado in spiaggia sabato.",
+    "example_de": "Ich gehe am Samstag an den Strand."
+  },
+  {
+    "id": "vedere",
+    "rank": 65,
+    "es": "vedere",
+    "de": [
+      "sehen"
+    ],
+    "pos": "verbo",
+    "example_es": "Voglio vedere quel film.",
+    "example_de": "Ich möchte diesen Film sehen."
+  },
+  {
+    "id": "dare",
+    "rank": 66,
+    "es": "dare",
+    "de": [
+      "geben"
+    ],
+    "pos": "verbo",
+    "example_es": "Il buio mi dà paura.",
+    "example_de": "Ich habe Angst vor der Dunkelheit.",
+    "note": "Wörtlich: 'die Dunkelheit gibt mir Angst.'"
+  },
+  {
+    "id": "sapere",
+    "rank": 67,
+    "es": "sapere",
+    "de": [
+      "wissen"
+    ],
+    "pos": "verbo",
+    "example_es": "Non so la risposta.",
+    "example_de": "Ich weiß die Antwort nicht."
+  },
+  {
+    "id": "volere",
+    "rank": 68,
+    "es": "volere",
+    "de": [
+      "wollen, mögen"
+    ],
+    "pos": "verbo",
+    "example_es": "Voglio imparare l'italiano.",
+    "example_de": "Ich möchte Italienisch lernen."
+  },
+  {
+    "id": "arrivare",
+    "rank": 69,
+    "es": "arrivare",
+    "de": [
+      "ankommen"
+    ],
+    "pos": "verbo",
+    "example_es": "Il treno arriva alle nove.",
+    "example_de": "Der Zug kommt um neun Uhr an."
+  },
+  {
+    "id": "passare",
+    "rank": 70,
+    "es": "passare",
+    "de": [
+      "vorbeigehen, verbringen"
+    ],
+    "pos": "verbo",
+    "example_es": "Passiamo le vacanze al mare.",
+    "example_de": "Wir verbringen die Ferien am Meer."
+  },
+  {
+    "id": "dovere",
+    "rank": 71,
+    "es": "dovere",
+    "de": [
+      "sollen, müssen"
+    ],
+    "pos": "verbo",
+    "example_es": "Devi riposare di più.",
+    "example_de": "Du solltest dich mehr ausruhen."
+  },
+  {
+    "id": "mettere",
+    "rank": 72,
+    "es": "mettere",
+    "de": [
+      "legen, stellen, setzen"
+    ],
+    "pos": "verbo",
+    "example_es": "Metto il libro sul tavolo.",
+    "example_de": "Ich lege das Buch auf den Tisch."
+  },
+  {
+    "id": "sembrare",
+    "rank": 73,
+    "es": "sembrare",
+    "de": [
+      "scheinen, aussehen wie"
+    ],
+    "pos": "verbo",
+    "example_es": "Mi sembra una buona idea.",
+    "example_de": "Das scheint mir eine gute Idee zu sein."
+  },
+  {
+    "id": "restare",
+    "rank": 74,
+    "es": "restare",
+    "de": [
+      "bleiben"
+    ],
+    "pos": "verbo",
+    "example_es": "Restiamo a casa stasera.",
+    "example_de": "Wir bleiben heute Abend zu Hause."
+  },
+  {
+    "id": "credere",
+    "rank": 75,
+    "es": "credere",
+    "de": [
+      "glauben"
+    ],
+    "pos": "verbo",
+    "example_es": "Credo che pioverà.",
+    "example_de": "Ich glaube, es wird regnen."
+  },
+  {
+    "id": "parlare",
+    "rank": 76,
+    "es": "parlare",
+    "de": [
+      "sprechen"
+    ],
+    "pos": "verbo",
+    "example_es": "Parlo un po' di italiano.",
+    "example_de": "Ich spreche ein bisschen Italienisch."
+  },
+  {
+    "id": "portare",
+    "rank": 77,
+    "es": "portare",
+    "de": [
+      "tragen, bringen, mitnehmen"
+    ],
+    "pos": "verbo",
+    "example_es": "Porto sempre le chiavi in tasca.",
+    "example_de": "Ich habe die Schlüssel immer in der Tasche dabei.",
+    "note": "Deckt je nach Kontext sowohl 'bringen' als auch 'mitnehmen/tragen' ab - anders als im Deutschen gibt es dafür nur ein Verb; die Richtung ergibt sich aus dem Zusammenhang."
+  },
+  {
+    "id": "lasciare",
+    "rank": 78,
+    "es": "lasciare",
+    "de": [
+      "lassen, verlassen"
+    ],
+    "pos": "verbo",
+    "example_es": "Lascia la porta aperta, per favore.",
+    "example_de": "Lass bitte die Tür offen."
+  },
+  {
+    "id": "seguire",
+    "rank": 79,
+    "es": "seguire",
+    "de": [
+      "folgen, weitermachen"
+    ],
+    "pos": "verbo",
+    "example_es": "Segui dritto e poi gira a sinistra.",
+    "example_de": "Geh geradeaus weiter und bieg dann links ab."
+  },
+  {
+    "id": "trovare",
+    "rank": 80,
+    "es": "trovare",
+    "de": [
+      "finden"
+    ],
+    "pos": "verbo",
+    "example_es": "Non trovo le chiavi.",
+    "example_de": "Ich finde meine Schlüssel nicht."
+  },
+  {
+    "id": "chiamare",
+    "rank": 81,
+    "es": "chiamare",
+    "de": [
+      "nennen, anrufen"
+    ],
+    "pos": "verbo",
+    "example_es": "Ti chiamo stasera.",
+    "example_de": "Ich rufe dich heute Abend an."
+  },
+  {
+    "id": "venire",
+    "rank": 82,
+    "es": "venire",
+    "de": [
+      "kommen"
+    ],
+    "pos": "verbo",
+    "example_es": "Vieni alla festa?",
+    "example_de": "Kommst du zur Party?"
+  },
+  {
+    "id": "pensare",
+    "rank": 83,
+    "es": "pensare",
+    "de": [
+      "denken"
+    ],
+    "pos": "verbo",
+    "example_es": "Penso a te ogni giorno.",
+    "example_de": "Ich denke jeden Tag an dich."
+  },
+  {
+    "id": "uscire",
+    "rank": 84,
+    "es": "uscire",
+    "de": [
+      "hinausgehen, ausgehen"
+    ],
+    "pos": "verbo",
+    "example_es": "Usciamo a cena il venerdì.",
+    "example_de": "Freitags gehen wir essen."
+  },
+  {
+    "id": "tornare",
+    "rank": 85,
+    "es": "tornare",
+    "de": [
+      "zurückkommen"
+    ],
+    "pos": "verbo",
+    "example_es": "Torno a casa alle sei.",
+    "example_de": "Ich komme um sechs Uhr nach Hause zurück."
+  },
+  {
+    "id": "prendere",
+    "rank": 86,
+    "es": "prendere",
+    "de": [
+      "nehmen, trinken"
+    ],
+    "pos": "verbo",
+    "example_es": "Prendo un caffè.",
+    "example_de": "Ich trinke einen Kaffee."
+  },
+  {
+    "id": "conoscere",
+    "rank": 87,
+    "es": "conoscere",
+    "de": [
+      "kennen, kennenlernen"
+    ],
+    "pos": "verbo",
+    "example_es": "Non conosco questa città.",
+    "example_de": "Ich kenne diese Stadt nicht.",
+    "note": "'conoscere' für Personen/Orte kennen, 'sapere' für Fakten/Fähigkeiten."
+  },
+  {
+    "id": "vivere",
+    "rank": 88,
+    "es": "vivere",
+    "de": [
+      "leben, wohnen"
+    ],
+    "pos": "verbo",
+    "example_es": "Vivo in un appartamento piccolo.",
+    "example_de": "Ich wohne in einer kleinen Wohnung."
+  },
+  {
+    "id": "sentire",
+    "rank": 89,
+    "es": "sentire",
+    "de": [
+      "fühlen, hören"
+    ],
+    "pos": "verbo",
+    "example_es": "Sento molto freddo.",
+    "example_de": "Mir ist sehr kalt.",
+    "note": "Deckt sowohl 'fühlen' als auch das schlichte 'hören' ab (siehe 'udire')."
+  },
+  {
+    "id": "provare",
+    "rank": 90,
+    "es": "provare",
+    "de": [
+      "versuchen, probieren"
+    ],
+    "pos": "verbo",
+    "example_es": "Provo a parlare più italiano.",
+    "example_de": "Ich versuche, mehr Italienisch zu sprechen."
+  },
+  {
+    "id": "guardare",
+    "rank": 91,
+    "es": "guardare",
+    "de": [
+      "schauen, ansehen"
+    ],
+    "pos": "verbo",
+    "example_es": "Guardo la televisione la sera.",
+    "example_de": "Ich schaue abends fern.",
+    "note": "Falscher Freund: bedeutet 'schauen/ansehen', nicht 'aufbewahren' (das wäre 'conservare')."
+  },
+  {
+    "id": "contare",
+    "rank": 92,
+    "es": "contare",
+    "de": [
+      "zählen"
+    ],
+    "pos": "verbo",
+    "example_es": "So contare fino a cento in italiano.",
+    "example_de": "Ich kann auf Italienisch bis hundert zählen.",
+    "note": "Für 'erzählen' verwendet man im Italienischen das verwandte Verb 'raccontare'."
+  },
+  {
+    "id": "iniziare",
+    "rank": 93,
+    "es": "iniziare",
+    "de": [
+      "anfangen"
+    ],
+    "pos": "verbo",
+    "example_es": "La lezione inizia alle nove.",
+    "example_de": "Der Unterricht beginnt um neun Uhr."
+  },
+  {
+    "id": "aspettare",
+    "rank": 94,
+    "es": "aspettare",
+    "de": [
+      "warten"
+    ],
+    "pos": "verbo",
+    "example_es": "Aspetto l'autobus.",
+    "example_de": "Ich warte auf den Bus.",
+    "note": "Bedeutet nur 'warten' - für 'hoffen' gibt es das eigene Verb 'sperare'."
+  },
+  {
+    "id": "cercare",
+    "rank": 95,
+    "es": "cercare",
+    "de": [
+      "suchen"
+    ],
+    "pos": "verbo",
+    "example_es": "Cerco i miei occhiali.",
+    "example_de": "Ich suche meine Brille."
+  },
+  {
+    "id": "esistere",
+    "rank": 96,
+    "es": "esistere",
+    "de": [
+      "existieren"
+    ],
+    "pos": "verbo",
+    "example_es": "Quel problema non esiste più.",
+    "example_de": "Dieses Problem gibt es nicht mehr."
+  },
+  {
+    "id": "entrare",
+    "rank": 97,
+    "es": "entrare",
+    "de": [
+      "hineingehen, eintreten"
+    ],
+    "pos": "verbo",
+    "example_es": "Entriamo nel negozio.",
+    "example_de": "Wir betreten das Geschäft."
+  },
+  {
+    "id": "lavorare",
+    "rank": 98,
+    "es": "lavorare",
+    "de": [
+      "arbeiten"
+    ],
+    "pos": "verbo",
+    "example_es": "Lavoro dal lunedì al venerdì.",
+    "example_de": "Ich arbeite von Montag bis Freitag."
+  },
+  {
+    "id": "scrivere",
+    "rank": 99,
+    "es": "scrivere",
+    "de": [
+      "schreiben"
+    ],
+    "pos": "verbo",
+    "example_es": "Scrivo un messaggio alla mia amica.",
+    "example_de": "Ich schreibe meiner Freundin eine Nachricht."
+  },
+  {
+    "id": "perdere",
+    "rank": 100,
+    "es": "perdere",
+    "de": [
+      "verlieren"
+    ],
+    "pos": "verbo",
+    "example_es": "Non voglio perdere il treno.",
+    "example_de": "Ich möchte den Zug nicht verpassen."
+  },
+  {
+    "id": "produrre",
+    "rank": 101,
+    "es": "produrre",
+    "de": [
+      "produzieren, herstellen"
+    ],
+    "pos": "verbo",
+    "example_es": "La fabbrica produce mobili.",
+    "example_de": "Die Fabrik stellt Möbel her."
+  },
+  {
+    "id": "succedere",
+    "rank": 102,
+    "es": "succedere",
+    "de": [
+      "geschehen, passieren"
+    ],
+    "pos": "verbo",
+    "example_es": "Cosa è successo ieri sera?",
+    "example_de": "Was ist letzte Nacht passiert?"
+  },
+  {
+    "id": "capire",
+    "rank": 103,
+    "es": "capire",
+    "de": [
+      "verstehen"
+    ],
+    "pos": "verbo",
+    "example_es": "Non capisco questa parola.",
+    "example_de": "Ich verstehe dieses Wort nicht."
+  },
+  {
+    "id": "chiedere",
+    "rank": 104,
+    "es": "chiedere",
+    "de": [
+      "fragen, bitten"
+    ],
+    "pos": "verbo",
+    "example_es": "Chiedo un'informazione al cameriere.",
+    "example_de": "Ich frage den Kellner nach einer Auskunft."
+  },
+  {
+    "id": "ricordare",
+    "rank": 105,
+    "es": "ricordare",
+    "de": [
+      "sich erinnern"
+    ],
+    "pos": "verbo",
+    "example_es": "Non ricordo il suo nome.",
+    "example_de": "Ich erinnere mich nicht an seinen Namen."
+  },
+  {
+    "id": "finire",
+    "rank": 106,
+    "es": "finire",
+    "de": [
+      "beenden, fertig sein"
+    ],
+    "pos": "verbo",
+    "example_es": "Finisco di lavorare alle cinque.",
+    "example_de": "Ich höre um fünf Uhr auf zu arbeiten."
+  },
+  {
+    "id": "permettere",
+    "rank": 107,
+    "es": "permettere",
+    "de": [
+      "erlauben"
+    ],
+    "pos": "verbo",
+    "example_es": "Non è permesso fumare qui.",
+    "example_de": "Rauchen ist hier nicht erlaubt."
+  },
+  {
+    "id": "apparire",
+    "rank": 108,
+    "es": "apparire",
+    "de": [
+      "erscheinen, auftauchen"
+    ],
+    "pos": "verbo",
+    "example_es": "Il sole appare tra le nuvole.",
+    "example_de": "Die Sonne erscheint zwischen den Wolken."
+  },
+  {
+    "id": "ottenere",
+    "rank": 109,
+    "es": "ottenere",
+    "de": [
+      "erreichen, bekommen"
+    ],
+    "pos": "verbo",
+    "example_es": "Ho ottenuto il lavoro.",
+    "example_de": "Ich habe die Stelle bekommen."
+  },
+  {
+    "id": "cominciare",
+    "rank": 110,
+    "es": "cominciare",
+    "de": [
+      "beginnen"
+    ],
+    "pos": "verbo",
+    "example_es": "La partita comincia presto.",
+    "example_de": "Das Spiel beginnt bald."
+  },
+  {
+    "id": "servire",
+    "rank": 111,
+    "es": "servire",
+    "de": [
+      "dienen, servieren, nötig sein"
+    ],
+    "pos": "verbo",
+    "example_es": "A cosa serve questo?",
+    "example_de": "Wofür ist das gut?"
+  },
+  {
+    "id": "prelevare",
+    "rank": 112,
+    "es": "prelevare",
+    "de": [
+      "abheben (Geld)"
+    ],
+    "pos": "verbo",
+    "example_es": "Prelevo dei soldi al bancomat.",
+    "example_de": "Ich hebe Geld am Automaten ab."
+  },
+  {
+    "id": "necessitare",
+    "rank": 113,
+    "es": "necessitare",
+    "de": [
+      "brauchen, benötigen"
+    ],
+    "pos": "verbo",
+    "example_es": "Necessito di più tempo.",
+    "example_de": "Ich brauche mehr Zeit.",
+    "note": "Im Alltag sagt man häufiger 'avere bisogno di' statt 'necessitare'."
+  },
+  {
+    "id": "mantenere",
+    "rank": 114,
+    "es": "mantenere",
+    "de": [
+      "aufrechterhalten, unterhalten"
+    ],
+    "pos": "verbo",
+    "example_es": "È importante mantenere la calma.",
+    "example_de": "Es ist wichtig, ruhig zu bleiben."
+  },
+  {
+    "id": "risultare",
+    "rank": 115,
+    "es": "risultare",
+    "de": [
+      "sich herausstellen, ergeben"
+    ],
+    "pos": "verbo",
+    "example_es": "Il viaggio è risultato molto caro.",
+    "example_de": "Die Reise stellte sich als sehr teuer heraus."
+  },
+  {
+    "id": "leggere",
+    "rank": 116,
+    "es": "leggere",
+    "de": [
+      "lesen"
+    ],
+    "pos": "verbo",
+    "example_es": "Mi piace leggere prima di dormire.",
+    "example_de": "Ich lese gerne, bevor ich schlafe."
+  },
+  {
+    "id": "cadere",
+    "rank": 117,
+    "es": "cadere",
+    "de": [
+      "fallen"
+    ],
+    "pos": "verbo",
+    "example_es": "Le foglie cadono in autunno.",
+    "example_de": "Im Herbst fallen die Blätter."
+  },
+  {
+    "id": "cambiare",
+    "rank": 118,
+    "es": "cambiare",
+    "de": [
+      "ändern, wechseln"
+    ],
+    "pos": "verbo",
+    "example_es": "Voglio cambiare lavoro.",
+    "example_de": "Ich möchte den Job wechseln."
+  },
+  {
+    "id": "presentare",
+    "rank": 119,
+    "es": "presentare",
+    "de": [
+      "vorstellen, präsentieren"
+    ],
+    "pos": "verbo",
+    "example_es": "Ti presento mio fratello.",
+    "example_de": "Ich stelle dir meinen Bruder vor."
+  },
+  {
+    "id": "creare",
+    "rank": 120,
+    "es": "creare",
+    "de": [
+      "erschaffen, erstellen"
+    ],
+    "pos": "verbo",
+    "example_es": "Stiamo per creare un progetto nuovo.",
+    "example_de": "Wir werden ein neues Projekt erstellen."
+  },
+  {
+    "id": "aprire",
+    "rank": 121,
+    "es": "aprire",
+    "de": [
+      "öffnen"
+    ],
+    "pos": "verbo",
+    "example_es": "Puoi aprire la finestra?",
+    "example_de": "Kannst du das Fenster öffnen?"
+  },
+  {
+    "id": "considerare",
+    "rank": 122,
+    "es": "considerare",
+    "de": [
+      "betrachten, in Erwägung ziehen"
+    ],
+    "pos": "verbo",
+    "example_es": "Considero questa una buona opzione.",
+    "example_de": "Ich finde, das ist eine gute Option."
+  },
+  {
+    "id": "udire",
+    "rank": 123,
+    "es": "udire",
+    "de": [
+      "hören"
+    ],
+    "pos": "verbo",
+    "example_es": "Odi quel rumore?",
+    "example_de": "Hörst du dieses Geräusch?",
+    "note": "Eher formell/literarisch; im Alltag verwendet man meist 'sentire'. Nicht zu verwechseln mit 'ascoltare' (aktiv zuhören)."
+  },
+  {
+    "id": "terminare",
+    "rank": 124,
+    "es": "terminare",
+    "de": [
+      "beenden, enden"
+    ],
+    "pos": "verbo",
+    "example_es": "Il film termina alle undici.",
+    "example_de": "Der Film endet um elf Uhr.",
+    "note": "Bedeutungsnah zu 'finire'; wird oft für das offizielle/geplante Ende von etwas verwendet (ein Film, ein Kurs)."
+  },
+  {
+    "id": "trasformare",
+    "rank": 125,
+    "es": "trasformare",
+    "de": [
+      "verwandeln"
+    ],
+    "pos": "verbo",
+    "example_es": "L'acqua si trasforma in ghiaccio.",
+    "example_de": "Wasser verwandelt sich in Eis."
+  },
+  {
+    "id": "vincere",
+    "rank": 126,
+    "es": "vincere",
+    "de": [
+      "gewinnen"
+    ],
+    "pos": "verbo",
+    "example_es": "La nostra squadra ha vinto la partita.",
+    "example_de": "Unsere Mannschaft hat das Spiel gewonnen."
+  },
+  {
+    "id": "formare",
+    "rank": 127,
+    "es": "formare",
+    "de": [
+      "bilden, formen"
+    ],
+    "pos": "verbo",
+    "example_es": "Stiamo per formare una squadra nuova.",
+    "example_de": "Wir werden ein neues Team bilden."
+  },
+  {
+    "id": "partire",
+    "rank": 128,
+    "es": "partire",
+    "de": [
+      "abfahren, aufbrechen"
+    ],
+    "pos": "verbo",
+    "example_es": "Il treno parte alle dieci.",
+    "example_de": "Der Zug fährt um zehn Uhr ab."
+  },
+  {
+    "id": "morire",
+    "rank": 129,
+    "es": "morire",
+    "de": [
+      "sterben"
+    ],
+    "pos": "verbo",
+    "example_es": "Muoio di fame.",
+    "example_de": "Ich sterbe vor Hunger.",
+    "note": "Oft übertragen benutzt, z. B. 'morire di fame/di ridere'."
+  },
+  {
+    "id": "accettare",
+    "rank": 130,
+    "es": "accettare",
+    "de": [
+      "akzeptieren, annehmen"
+    ],
+    "pos": "verbo",
+    "example_es": "Accetto il tuo invito.",
+    "example_de": "Ich nehme deine Einladung an."
+  },
+  {
+    "id": "realizzare",
+    "rank": 131,
+    "es": "realizzare",
+    "de": [
+      "durchführen, verwirklichen; (auch) merken"
+    ],
+    "pos": "verbo",
+    "example_es": "Ho realizzato il mio sogno.",
+    "example_de": "Ich habe mir meinen Traum verwirklicht.",
+    "note": "'realizzare' bedeutet sowohl 'durchführen/verwirklichen' als auch umgangssprachlich 'merken/begreifen' - im Deutschen sind das zwei ganz unterschiedliche Wörter."
+  },
+  {
+    "id": "supporre",
+    "rank": 132,
+    "es": "supporre",
+    "de": [
+      "annehmen, vermuten"
+    ],
+    "pos": "verbo",
+    "example_es": "Suppongo che tu abbia ragione.",
+    "example_de": "Ich nehme an, dass du recht hast."
+  },
+  {
+    "id": "comprendere",
+    "rank": 133,
+    "es": "comprendere",
+    "de": [
+      "verstehen, begreifen"
+    ],
+    "pos": "verbo",
+    "example_es": "Comprendo la tua situazione.",
+    "example_de": "Ich verstehe deine Situation.",
+    "note": "Etwas formeller als 'capire', mit dem es weitgehend austauschbar ist."
+  },
+  {
+    "id": "riuscire",
+    "rank": 134,
+    "es": "riuscire",
+    "de": [
+      "schaffen, es gelingen"
+    ],
+    "pos": "verbo",
+    "example_es": "Alla fine sono riuscito a finire il progetto.",
+    "example_de": "Am Ende habe ich es geschafft, das Projekt abzuschließen.",
+    "note": "Wird mit 'essere' konjugiert und mit 'a + Infinitiv' konstruiert (riuscire a fare qualcosa)."
+  }
+]
